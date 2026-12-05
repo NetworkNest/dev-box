@@ -1,0 +1,14 @@
+services:
+  dev-box:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    container_name: dev-box
+    working_dir: /dev-box
+    volumes:
+    - dev-box:/dev-box
+    stdin_open: true
+    tty: ture  
+
+volumes:
+  dev-box:
