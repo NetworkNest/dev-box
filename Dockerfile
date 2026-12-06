@@ -1,6 +1,6 @@
 FROM alpine:latest
 
-RUN apk add -- no-cache \
+RUN apk add --no-cache \
     git \
     vim \
     tmux \
