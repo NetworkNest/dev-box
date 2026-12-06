@@ -8,7 +8,7 @@ services:
     volumes:
     - dev-box:/dev-box
     stdin_open: true
-    tty: ture  
+    tty: true  
 
 volumes:
   dev-box:
